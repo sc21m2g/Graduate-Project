@@ -1,0 +1,60 @@
+# Python cache and build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Runtime outputs
+outputs/
+videos/
+*.mp4
+*.avi
+*.mov
+
+# Training and verification reports
+safety_report*.json
+safety_report*.csv
+safety_report*.md
+figs/
+figures/reports/
+
+# Training logs
+logs/
+
+# Model checkpoints: ignore generated experiments by default.
+models/goal-conditioned/*.zip
+!models/goal-conditioned/gcrl_follow_main_fixed_v3.zip
+!models/goal-conditioned/ltl2action_follow_gcrl_fixed.zip
+
+# Keep primitive policies because deployment depends on them.
+!models/primitives/
+!models/primitives/highway/
+!models/primitives/highway/*.zip
+!models/primitives/highway/*/
+!models/primitives/highway/*/best_model.zip
+!models/primitives/highway/*/evaluations.npz
+
+# Local data or temporary files
+data/
+tmp/
+temp/
+*.log

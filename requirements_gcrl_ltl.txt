@@ -1,0 +1,11 @@
+# Optional: Büchi automata + LTL planning (Linux / WSL recommended).
+# Official wheels may not exist for all Windows setups; use conda-forge or WSL.
+# spot
+# See: https://spot.lrde.epita.fr/install.html
+
+# Core project (if not already installed)
+# numpy
+# torch
+# stable-baselines3
+# gymnasium
+# highway-env
